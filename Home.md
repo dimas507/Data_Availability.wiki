@@ -1,4 +1,4 @@
-Story board evaluation and pre-prototy
+Story board evaluation and alpha version of application 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
