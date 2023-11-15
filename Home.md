@@ -1095,8 +1095,8 @@ minor-fareast;mso-ansi-language:EN-US;mso-fareast-language:JA'>Storyboard
 evaluation structure<o:p></o:p></span></p>
 
 # Story board
+![Story board en ingles](https://github.com/dimas507/Data_Availability/assets/99894182/9da3b4c3-c542-4d20-9458-91185c836bf1)
 
-![Story board en ingles](https://github.com/dimas507/Data_Availability/assets/99894182/2f3e572c-ac23-46df-b282-4677529ed1a8)
 
 
 # Resultados iniciales del estudio de la idea utilizando la escala de lickert
