@@ -1094,9 +1094,162 @@ lang=EN-US style='mso-fareast-font-family:"MS Mincho";mso-fareast-theme-font:
 minor-fareast;mso-ansi-language:EN-US;mso-fareast-language:JA'>Storyboard
 evaluation structure<o:p></o:p></span></p>
 
+Tabla 1. Detalles de los participantes del estudio
+
 | Participants | Stimuli | Procedure |
 | ------------ | ------- | --------- |
 | 20 students studying special education and 15 experts in the field, including psychologists and computer scientists. | Evaluate whether the proposal was suitable to be developed using AR. | 1. Greeting the participants.<br>2. Brief introduction to the research and its purpose.<br>3. Presentation of the storyboard and explanation.<br>4. Complete the survey.<br>5. We thank the participants. |
+
+
+
+
+Tabla 2. Valores resultantes del estudio de la idea utilizando la escala de lickert
+
+| ID | Edad | Sexo      | Tipo de participante                        | Especialidad                   | Innovación | Facilidad de uso | Inventivo | Emocionante | Creativo | Eficiencia | Atractivo | Valor | Claridad | Cumple con las expectativas | ¿Recomendarías esta propuesta, o participarías en una investigación como esta? | Indica tres palabras que describen la idea del prototipo. |
+| -- | ---- | --------- | ------------------------------------------- | ------------------------------ | ---------- | ---------------- | --------- | ----------- | -------- | ---------- | --------- | ----- | -------- | --------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------- |
+| 1  | 35   | Femenino  | Experto en el area de sistemas informáticos | Dra. En sistemas informáticos  | 5          | 3                | 5         | 3           | 5        | 5          | 5         | 5     | 5        | 4                           | 8                                                                              | Novedad, Singular, Pintoresco                             |
+| 2  | 18   | Femenino  | Estudiante                                  | Educación especial             | 4          | 2                | 4         | 2           | 4        | 4          | 4         | 5     | 4        | 5                           | 7                                                                              | Innovador, Creativo, Original                             |
+| 3  | 22   | Masculino | Estudiante                                  | Educacion especial             | 4          | 3                | 4         | 3           | 3        | 3          | 4         | 4     | 3        | 4                           | 8                                                                              | Innovador, Creativo, Interesante                          |
+| 4  | 19   | Femenino  | Estudiante                                  | Educación especial             | 5          | 5                | 5         | 5           | 4        | 3          | 4         | 3     | 4        | 3                           | 8                                                                              | Excelente, Innovador                                      |
+| 5  | 25   | Femenino  | Estudiante                                  | Educación especial             | 4          | 4                | 5         | 4           | 5        | 3          | 4         | 4     | 4        | 4                           | 8                                                                              | Creativo, Actual, Ayuda                                   |
+| 6  | 21   | Femenino  | Estudiante                                  | Educación especial             | 3          | 4                | 3         | 3           | 4        | 4          | 4         | 3     | 4        | 5                           | 6                                                                              | Educación especial                                        |
+| 7  | 23   | Femenino  | Estudiante                                  | Educación Especial             | 5          | 4                | 5         | 4           | 5        | 5          | 5         | 4     | 5        | 5                           | 9                                                                              | Atrayente, Interesante, Innovador                         |
+| 8  | 20   | Masculino | Estudiante                                  | Educación Especial             | 5          | 5                | 5         | 5           | 5        | 5          | 5         | 5     | 5        | 5                           | 10                                                                             | Creativo Novedoso Bueno                                   |
+| 9  | 22   | Femenino  | Estudiante                                  | Educación especial             | 3          | 3                | 4         | 4           | 5        | 5          | 4         | 5     | 4        | 4                           | 8                                                                              | Ingenioso, Creativo, Ayuda                                |
+| 10 | 26   | Masculino | Estudiante                                  | Educación Especial             | 4          | 5                | 4         | 4           | 5        | 4          | 4         | 5     | 4        | 4                           | 8                                                                              | Bueno Creativo Novedoso                                   |
+| 11 | 20   | Femenino  | Estudiante                                  | Educación especial             | 4          | 3                | 4         | 3           | 4        | 4          | 4         | 5     | 5        | 4                           | 8                                                                              | Original, Creativo, Innovador                             |
+| 12 | 35   | Femenino  | Otro                                        | Trabajadora social             | 4          | 5                | 4         | 5           | 4        | 5          | 4         | 5     | 4        | 5                           | 8                                                                              | Novedoso Conectivo Bello                                  |
+| 13 | 26   | Masculino | Otro                                        | Trabajador social              | 5          | 4                | 5         | 4           | 5        | 4          | 5         | 4     | 5        | 4                           | 9                                                                              | Inventivo Motivante Valioso                               |
+| 14 | 20   | Masculino | Estudiante                                  | Educación especial             | 5          | 3                | 4         | 3           | 5        | 4          | 5         | 5     | 4        | 5                           | 10                                                                             | Creativo, Empático, Original                              |
+| 15 | 45   | Femenino  | Otro                                        | Trabajadora social             | 5          | 5                | 5         | 5           | 4        | 4          | 4         | 4     | 4        | 4                           | 10                                                                             | Agradable Valioso Creativo                                |
+| 16 | 19   | Masculino | Estudiante                                  | Educación especial             | 4          | 4                | 5         | 4           | 4        | 3          | 4         | 4     | 3        | 4                           | 8                                                                              | Respeto, Comprensión, Conocimiento                        |
+| 17 | 29   | Masculino | Otro                                        | Investigador                   | 5          | 5                | 5         | 5           | 5        | 5          | 5         | 5     | 5        | 5                           | 10                                                                             | Innovador Creativo Valioso                                |
+| 18 | 45   | Masculino | Otro                                        | Investigador                   | 5          | 5                | 5         | 5           | 5        | 5          | 4         | 4     | 4        | 4                           | 9                                                                              | Novedoso Bueno Agradable                                  |
+| 19 | 40   | Femenino  | Otro                                        | Investigador                   | 4          | 5                | 4         | 5           | 5        | 4          | 5         | 5     | 4        | 5                           | 10                                                                             | Innovador Atrevido Atractivo                              |
+| 20 | 27   | Femenino  | Experto en el area de sistemas informáticos | Ing. en Sistemas y Computación | 5          | 3                | 4         | 3           | 4        | 4          | 5         | 4     | 5        | 5                           | 6                                                                              | Innovador, Creativo, Usable                               |
+| 21 | 30   | Femenino  | Otro                                        | Psicología                     | 5          | 5                | 4         | 4           | 5        | 5          | 5         | 4     | 4        | 4                           | 9                                                                              | Innovador Sencillo Bueno                                  |
+| 22 | 19   | Masculino | Estudiante                                  | Educación especial             | 3          | 4                | 4         | 2           | 4        | 4          | 4         | 4     | 4        | 4                           | 5                                                                              | Genial, Util                                              |
+| 23 | 32   | Masculino | Otro                                        | Psicología                     | 4          | 4                | 4         | 4           | 4        | 4          | 4         | 4     | 4        | 4                           | 9                                                                              | Motivante Bueno Creativo                                  |
+| 24 | 33   | Masculino | Otro                                        | Psicología                     | 4          | 4                | 4         | 5           | 5        | 5          | 4         | 4     | 4        | 5                           | 10                                                                             | Innovador Bueno Creativo                                  |
+| 25 | 21   | Masculino | Estudiante                                  | Educación especial             | 5          | 5                | 4         | 1           | 3        | 4          | 3         | 4     | 5        | 4                           | 6                                                                              | Aprendizaje, Innovador, Dinámico                          |
+| 26 | 40   | Masculino | Profesor                                    | Primaria                       | 4          | 4                | 5         | 2           | 4        | 4          | 5         | 5     | 5        | 5                           | 8                                                                              | Bueno Creativo Innovador                                  |
+| 27 | 21   | Femenino  | Estudiante                                  | Educación especial             | 4          | 3                | 4         | 2           | 4        | 3          | 3         | 4     | 4        | 3                           | 6                                                                              | Innovador, Creativo, Didáctico                            |
+| 28 | 48   | Masculino | Profesor                                    | Primaria                       | 5          | 5                | 5         | 1           | 4        | 5          | 5         | 5     | 5        | 5                           | 9                                                                              | Innovador Motivante Novedoso                              |
+| 29 | 20   | Femenino  | Estudiante                                  | Educación especial             | 4          | 3                | 4         | 2           | 4        | 3          | 4         | 3     | 4        | 3                           | 6                                                                              | Buena, Fácil, Util                                        |
+| 30 | 31   | Masculino | Profesor                                    | Primaria                       | 5          | 4                | 5         | 2           | 4        | 4          | 5         | 4     | 5        | 5                           | 9                                                                              | Sencillo Innovador Interesante                            |
+| 31 | 21   | Femenino  | Estudiante                                  | Educación especial             | 5          | 5                | 5         | 3           | 4        | 5          | 4         | 5     | 5        | 5                           | 9                                                                              | Ayuda, Innovación, Creativo                               |
+| 32 | 19   | Femenino  | Estudiante                                  | Educación especial             | 4          | 4                | 3         | 2           | 3        | 2          | 3         | 4     | 4        | 3                           | 8                                                                              | Inclusivo, Tecnologico, Pertinente                        |
+| 33 | 21   | Femenino  | Estudiante                                  | Educación especial             | 4          | 3                | 4         | 3           | 4        | 4          | 3         | 4     | 5        | 5                           | 4                                                                              | Práctico, Bueno, Atractivo                                |
+| 34 | 21   | Masculino | Estudiante                                  | Educación especial             | 4          | 3                | 3         | 2           | 4        | 3          | 4         | 3     | 3        | 3                           | 8                                                                              | Innovador, Creativo, Tecnología                           |
+| 35 | 27   | Femenino  | Profesor                                    | Primaria (ingles)              | 4          | 5                | 4         | 3           | 5        | 4          | 4         | 5     | 5        | 5                           | 9                                                                              | Inclusivo, Innovador, Creativo                            |
+
+
+
+Tabla 3. División de resultados para estudiantes de educación especial
+
+ID | Edad | Sexo | Tipo de participante | Especialidad | Innovación | Facilidad de uso | Inventivo | Emocionante | Creativo | Eficiencia | Atractivo | Valor | Claridad | Cumple con las expectativas | ¿Recomendarías esta propuesta, o participarías en una investigación como esta? | Indica tres palabras que describen la idea del prototipo.
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+2 |   | 18 | Femenino | Estudiante | Educación especial | 4 | 2 | 4 | 2 | 4 | 4 | 4 | 5 | 4 | 5 | 7 | Innovador, Creativo, Original
+3 |   | 22 | Masculino | Estudiante | Educacion especial | 4 | 3 | 4 | 3 | 3 | 3 | 4 | 4 | 3 | 4 | 8 | Innovador, Creativo, Interesante
+4 |   | 19 | Femenino | Estudiante | Educación especial | 5 | 5 | 5 | 5 | 4 | 3 | 4 | 3 | 4 | 3 | 8 | Excelente, Innovador
+5 |   | 25 | Femenino | Estudiante | Educación especial | 4 | 4 | 5 | 4 | 5 | 3 | 4 | 4 | 4 | 4 | 8 | Creativo, Actual, Ayuda
+6 |   | 21 | Femenino | Estudiante | Educación especial | 3 | 4 | 3 | 3 | 4 | 4 | 4 | 3 | 4 | 5 | 6 | Educación especial
+7 |   | 23 | Femenino | Estudiante | Educación Especial | 5 | 4 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 9 | Atrayente, Interesante, Innovador
+8 |   | 20 | Masculino | Estudiante | Educación Especial | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 10 | Creativo Novedoso Bueno
+9 |   | 22 | Femenino | Estudiante | Educación especial | 3 | 3 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | 4 | 8 | Ingenioso, Creativo, Ayuda
+10 |   | 26 | Masculino | Estudiante | Educación Especial | 4 | 5 | 4 | 4 | 5 | 4 | 4 | 5 | 4 | 4 | 8 | Bueno Creativo Novedoso
+11 |   | 20 | Femenino | Estudiante | Educación especial | 4 | 3 | 4 | 3 | 4 | 4 | 4 | 5 | 5 | 4 | 8 | Original, Creativo, Innovador
+14 |   | 20 | Masculino | Estudiante | Educación especial | 5 | 3 | 4 | 3 | 5 | 4 | 5 | 5 | 4 | 5 | 10 | Creativo, Empático, Original
+16 |   | 19 | Masculino | Estudiante | Educación especial | 4 | 4 | 5 | 4 | 4 | 3 | 4 | 4 | 3 | 4 | 8 | Respeto, Comprensión, Conocimiento
+22 |   | 19 | Masculino | Estudiante | Educación especial | 3 | 4 | 4 | 2 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | Genial, Util
+25 |   | 21 | Masculino | Estudiante | Educación especial | 5 | 5 | 4 | 1 | 3 | 4 | 3 | 4 | 5 | 4 | 6 | Aprendizaje, Innovador, Dinámico
+27 |   | 21 | Femenino | Estudiante | Educación especial | 4 | 3 | 4 | 2 | 4 | 3 | 3 | 4 | 4 | 3 | 6 | Innovador, Creativo, Didáctico
+29 |   | 20 | Femenino | Estudiante | Educación especial | 4 | 3 | 4 | 2 | 4 | 3 | 4 | 3 | 4 | 3 | 6 | Buena, Fácil, Util
+31 |   | 21 | Femenino | Estudiante | Educación especial | 5 | 5 | 5 | 3 | 4 | 5 | 4 | 5 | 5 | 5 | 9 | Ayuda, Innovación, Creativo
+32 |   | 19 | Femenino | Estudiante | Educación especial | 4 | 4 | 3 | 2 | 3 | 2 | 3 | 4 | 4 | 3 | 8 | Inclusivo, Tecnologico, Pertinente
+33 |   | 21 | Femenino | Estudiante | Educación especial | 4 | 3 | 4 | 3 | 4 | 4 | 3 | 4 | 5 | 5 | 4 | Práctico, Bueno, Atractivo
+34 |   | 21 | Masculino | Estudiante | Educación especial | 4 | 3 | 3 | 2 | 4 | 3 | 4 | 3 | 3 | 3 | 8 | Innovador, Creativo, Tecnología
+  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   | Femenino | 12 |   |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   | Masculino | 8 |   |   |   |   |   |   |   |   |   |   |   |   |  
+
+
+Tabla 4. División de resultados para expertos 
+
+
+ID | Edad | Sexo | Tipo de participante | Especialidad | Innovación | Facilidad de uso | Inventivo | Emocionante | Creativo | Eficiencia | Atractivo | Valor | Claridad | Cumple con las expectativas | ¿Recomendarías esta propuesta, o participarías en una investigación como esta? | Indica tres palabras que describen la idea del prototipo.
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+1 |   | 35 | Femenino | Experto en el area de sistemas informáticos | Dra. En sistemas informáticos | 5 | 3 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | 4 | 8 | Novedad, Singular, Pintoresco
+12 |   | 35 | Femenino | Otro | Trabajadora social | 4 | 5 | 4 | 5 | 4 | 5 | 4 | 5 | 4 | 5 | 8 | Novedoso Conectivo Bello
+13 |   | 26 | Masculino | Otro | Trabajador social | 5 | 4 | 5 | 4 | 5 | 4 | 5 | 4 | 5 | 4 | 9 | Inventivo Motivante Valioso
+15 |   | 45 | Femenino | Otro | Trabajadora social | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 10 | Agradable Valioso Creativo
+17 |   | 29 | Masculino | Otro | Investigador | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 10 | Innovador Creativo Valioso
+18 |   | 45 | Masculino | Otro | Investigador | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 4 | 9 | Novedoso Bueno Agradable
+19 |   | 40 | Femenino | Otro | Investigador | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 10 | Innovador Atrevido Atractivo
+20 |   | 27 | Femenino | Experto en el area de sistemas informáticos | Ing. en Sistemas y Computación | 5 | 3 | 4 | 3 | 4 | 4 | 5 | 4 | 5 | 5 | 6 | Innovador, Creativo, Usable
+21 |   | 30 | Femenino | Otro | Psicología | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | 4 | 9 | Innovador Sencillo Bueno
+23 |   | 32 | Masculino | Otro | Psicología | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 9 | Motivante Bueno Creativo
+24 |   | 33 | Masculino | Otro | Psicología | 4 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | 4 | 5 | 10 | Innovador Bueno Creativo
+26 |   | 40 | Masculino | Profesor | Primaria | 4 | 4 | 5 | 2 | 4 | 4 | 5 | 5 | 5 | 5 | 8 | Bueno Creativo Innovador
+28 |   | 48 | Masculino | Profesor | Primaria | 5 | 5 | 5 | 1 | 4 | 5 | 5 | 5 | 5 | 5 | 9 | Innovador Motivante Novedoso
+30 |   | 31 | Masculino | Profesor | Primaria | 5 | 4 | 5 | 2 | 4 | 4 | 5 | 4 | 5 | 5 | 9 | Sencillo Innovador Interesante
+35 |   | 27 | Femenino | Profesor | Primaria (ingles) | 4 | 5 | 4 | 3 | 5 | 4 | 4 | 5 | 5 | 5 | 9 | Inclusivo, Innovador, Creativo
+  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   | Femenino | 7 |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   | Masculino | 8 |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+
+
+
+
+Tabla 5. Agrupación de palabras para la nube de palabras 
+
+
+Palabra | Cantidad
+-- | --
+Novedad | 1
+Innovador | 14
+Excelente | 1
+Creativo | 11
+Educación Especial | 1
+Atractivo | 1
+Bueno | 7
+Ingenioso | 1
+Original | 3
+Conectivo | 1
+Hermoso | 1
+Inventivo | 1
+Motivador | 3
+Valioso | 3
+Agradable | 2
+Respeto | 1
+Audaz | 1
+Atractivo | 2
+Simple | 2
+Brillante | 1
+Aprendizaje | 1
+Interesante | 3
+Ayuda | 3
+Inclusivo | 2
+Práctico | 1
+Singular | 1
+Actual | 1
+Empático | 1
+Comprensivo | 1
+Útil | 3
+Fácil | 1
+Innovación | 1
+Tecnológico | 1
+Pintoresco | 1
+Conocimiento | 1
+Utilizable | 1
+Dinámico | 1
+Didáctico | 1
+Relevante | 1
+Atractivo | 1
+Tecnología | 1
+
 
 
 
