@@ -1252,6 +1252,58 @@ Tecnología | 1
 
 
 
+# Código utilizado para generar la imagen desde google colab
+
+import matplotlib.pyplot as plt
+--
+import numpy as np
+import pandas as pd
+import seaborn as sns
+ 
+# Seaborn para un estilo más bonito
+sns.set(style="whitegrid")
+ 
+# Supongamos que df es tu DataFrame con los datos correctos
+means = df.mean()
+ 
+# Ordenar los medios para el gráfico
+sorted_means = means.sort_values()
+ 
+# Definir un esquema de color
+colors = sns.color_palette("coolwarm", len(means))
+ 
+# Crear la figura y el eje
+fig, ax = plt.subplots(figsize=(12, 7))
+ 
+# Crear el gráfico de barras
+bars = ax.barh(sorted_means.index, sorted_means.values, color=colors)
+ 
+# Añadir las etiquetas de los valores en cada barra
+for bar in bars:
+width = bar.get_width()
+label_x_pos = width + 0.1 # ajustar para que la etiqueta no se superponga a la barra
+ax.text(label_x_pos, bar.get_y() + bar.get_height()/2, f'{width:.2f}', va='center')
+ 
+# Establecer las etiquetas y el título
+ax.set_xlabel('Average Rating', fontsize=12)
+ax.set_ylabel('Categories', fontsize=12)
+ax.set_title('Average Likert Scale Ratings by Category', fontsize=14, fontweight='bold')
+ 
+# Eliminar bordes innecesarios
+sns.despine()
+ 
+# Guardar la figura
+plt.tight_layout()
+plt.savefig("likert_scale_ratings.png", dpi=300)
+ 
+# Mostrar el gráfico
+plt.show()
+
+
+<img width="891" alt="image" src="https://github.com/dimas507/Data_Availability/assets/99894182/a70f7422-9d4f-465b-bf76-f3260f1e6f47">
+
+
+
 
 <!--EndFragment-->
 </body>
