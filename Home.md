@@ -1254,38 +1254,38 @@ Tecnología | 1
 
 # Código utilizado para generar la imagen desde google colab
 
-import matplotlib.pyplot as plt
---
-import numpy as np
-import pandas as pd
-import seaborn as sns
- 
+```python
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+import seaborn as sns
+
 sns.set(style="whitegrid")
- 
+
 means = df.mean()
- 
+
 sorted_means = means.sort_values()
- 
-colors = sns.color_palette("coolwarm", len(means))
- 
-fig, ax = plt.subplots(figsize=(12, 7))
- 
+
+colors = sns.color_palette("coolwarm", len(means))
+
+fig, ax = plt.subplots(figsize=(12, 7))
+
 bars = ax.barh(sorted_means.index, sorted_means.values, color=colors)
- 
-for bar in bars:
-width = bar.get_width()
-label_x_pos = width + 0.1 # ajustar para que la etiqueta no se superponga a la barra
-ax.text(label_x_pos, bar.get_y() + bar.get_height()/2, f'{width:.2f}', va='center')
+
+for bar in bars:
+    width = bar.get_width()
+    label_x_pos = width + 0.1 # ajustar para que la etiqueta no se superponga a la barra
+    ax.text(label_x_pos, bar.get_y() + bar.get_height()/2, f'{width:.2f}', va='center')
 
 ax.set_xlabel('Average Rating', fontsize=12)
 ax.set_ylabel('Categories', fontsize=12)
 ax.set_title('Average Likert Scale Ratings by Category', fontsize=14, fontweight='bold')
- 
+
 sns.despine()
- 
+
 plt.tight_layout()
 plt.savefig("likert_scale_ratings.png", dpi=300)
- 
+
 plt.show()
 
 ![Fig6 Forms](https://github.com/dimas507/Data_Availability/assets/99894182/34f0faf6-b33f-4f51-80db-0207f7be561a)
