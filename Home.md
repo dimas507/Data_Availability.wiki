@@ -1094,11 +1094,15 @@ lang=EN-US style='mso-fareast-font-family:"MS Mincho";mso-fareast-theme-font:
 minor-fareast;mso-ansi-language:EN-US;mso-fareast-language:JA'>Storyboard
 evaluation structure<o:p></o:p></span></p>
 
-
-
-Participants | Stimuli | Procedure
--- | -- | --
-20 students studying   special education and 15 experts in the field, including psychologists and   computer scientists. | Evaluate whether the proposal was   suitable to be developed using AR. | 1.       Greeting the   participants.   2.       Brief introduction to the research and its purpose.   3.       Presentation of the storyboard and explanation.   4.       Complete the survey.   5.       We thank the   participants.
+| Participants                                      | Stimuli                                       | Procedure                                        |
+| ------------------------------------------------- | --------------------------------------------- | ------------------------------------------------ |
+| 20 students studying special education and        | Evaluate whether the proposal was suitable to | 1. Greeting the participants.                    |
+| 15 experts in the field, including psychologists | be developed using AR.                        | 2. Brief introduction to the research and its    |
+| and computer scientists.                          |                                               | purpose.                                         |
+|                                                   |                                               | 3. Presentation of the storyboard and            |
+|                                                   |                                               | explanation.                                     |
+|                                                   |                                               | 4. Complete the survey.                          |
+|                                                   |                                               | 5. We thank the participants.                    |
 
 
 
