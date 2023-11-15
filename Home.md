@@ -1094,6 +1094,7 @@ lang=EN-US style='mso-fareast-font-family:"MS Mincho";mso-fareast-theme-font:
 minor-fareast;mso-ansi-language:EN-US;mso-fareast-language:JA'>Storyboard
 evaluation structure<o:p></o:p></span></p>
 
+# Resultados iniciales del estudio de la idea utilizando la escala de lickert
 Tabla 1. Detalles de los participantes del estudio
 
 | Participants | Stimuli | Procedure |
@@ -1250,6 +1251,9 @@ Relevante | 1
 Atractivo | 1
 Tecnología | 1
 
+Imagen de la nube de palabras 
+![nube de palabras](https://github.com/dimas507/Data_Availability/assets/99894182/10b36a61-bd55-4b4e-b480-58d9522ad793)
+
 
 
 # Código utilizado para generar la imagen desde google colab
@@ -1290,6 +1294,61 @@ plt.show()
 
 ```
 ![Fig6 Forms](https://github.com/dimas507/Data_Availability/assets/99894182/34f0faf6-b33f-4f51-80db-0207f7be561a)
+
+# Resultados de la aplicación versión alpha utilizando Attradiff
+
+
+Participant ID | Excluded from evaluation | Filled out completely | Editing time (sec.) | human - technical | isolating - connective | pleasant - unpleasant | inventive - conventional | simple - complicated | professional - unprofessional | ugly - attractive | practical - impractical | likeable - disagreeable | cumbersome - straightforward | stylish - tacky | predictable - unpredictable | cheap - premium | alienating - integrating | brings me closer to people - separates me from people | unpresentable - presentable | rejecting - inviting | unimaginative - creative | good - bad | confusing - clearly structured | repelling - appealing | bold - cautious | innovative - conservative | dull - captivating | undemanding - challenging | motivating - discouraging | novel - ordinary | unruly - manageable | Age | Gender | Education completion | Profession | Product experience
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  |   |   |   | men_tec | iso_ver | ang_una | ori_kon | ein_kom | fac_lai | hae_sch | pra_unp | sym_uns | ums_dir | sti_sti | vor_unb | min_wer | aus_ein | bri_tre | nic_vor | zur_ein | pha_kre | gut_sch | ver_ueb | abs_anz | mut_vor | inn_kon | lah_fes | har_her | mot_ent | neu_her | wid_han | age | gender | graduation | profession | experience
+7a932ab7-c776-4e6e-a6ae-ad46a5628d08 | N | Y | 318 | 2 | 6 | 6 | 6 | 4 | 7 | 7 | 7 | 7 | 5 | 7 | 4 | 6 | 6 | 7 | 6 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 6 | 6 | 7 | 7 | 6 | 2 | 2 | 4 | Trabajadora social | 1
+214c28fa-3ab4-45c0-816f-937952289a88 | N | Y | 370 | 3 | 4 | 5 | 5 | 6 | 6 | 5 | 6 | 7 | 5 | 6 | 6 | 7 | 5 | 3 | 6 | 4 | 6 | 6 | 5 | 7 | 3 | 7 | 6 | 2 | 6 | 7 | 6 | 1 | 1 | 4 | EEE | 1
+9a9a828b-8593-4d7b-89ce-962377594b85 | N | Y | 365 | 4 | 7 | 4 | 6 | 4 | 4 | 4 | 7 | 7 | 4 | 7 | 4 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 1 | 4 | 4 | 4 | 7 | 4 | 7 | 1 | 1 | 4 | EEE | 1
+7c6d699c-6454-457a-a678-f4586cd7caf2 | N | Y | 154 | 2 | 7 | 5 | 6 | 4 | 6 | 7 | 4 | 7 | 7 | 7 | 4 | 6 | 7 | 7 | 6 | 7 | 7 | 7 | 6 | 7 | 4 | 7 | 7 | 4 | 7 | 7 | 7 | 2 | 1 | 4 | EEE | 1
+75bb84c6-4260-417a-a1dd-00cf7e844e5e | N | Y | 141 | 2 | 5 | 4 | 7 | 5 | 6 | 7 | 7 | 7 | 6 | 4 | 3 | 6 | 7 | 4 | 6 | 5 | 7 | 6 | 6 | 5 | 4 | 7 | 7 | 7 | 6 | 5 | 6 | 2 | 1 | 4 | EEE | 1
+ee68464b-31cf-4a9a-9123-352107c22fa0 | N | Y | 151 | 6 | 6 | 6 | 7 | 3 | 7 | 1 | 2 | 7 | 2 | 7 | 6 | 6 | 6 | 7 | 6 | 6 | 7 | 7 | 7 | 7 | 3 | 7 | 7 | 6 | 7 | 7 | 7 | 3 | 2 | 4 | Maestro | 1
+acfea5a0-a745-45b5-ae81-0cf8491ed95e | N | Y | 362 | 5 | 5 | 5 | 6 | 3 | 6 | 5 | 7 | 7 | 5 | 5 | 4 | 5 | 4 | 3 | 6 | 6 | 7 | 6 | 6 | 7 | 4 | 7 | 7 | 5 | 6 | 6 | 5 | 2 | 1 | 4 | EEE | 1
+afcaeb76-4806-4e15-902d-4f457fc88707 | N | Y | 136 | 6 | 7 | 5 | 6 | 6 | 4 | 6 | 7 | 7 | 5 | 5 | 4 | 7 | 7 | 5 | 6 | 7 | 7 | 7 | 6 | 6 | 4 | 7 | 7 | 4 | 6 | 6 | 6 | 2 | 2 | 4 | EEE | 1
+4cb07ac0-5a15-40ff-b0c7-20ea27720712 | N | Y | 107 | 3 | 7 | 7 | 7 | 4 | 7 | 6 | 6 | 7 | 5 | 7 | 3 | 6 | 5 | 7 | 5 | 6 | 6 | 7 | 7 | 6 | 6 | 6 | 5 | 4 | 7 | 7 | 7 | 2 | 2 | 4 | EEE | 1
+afeb0820-2c78-45bf-986e-6f50abd0f0cf | N | Y | 149 | 4 | 6 | 6 | 6 | 4 | 6 | 6 | 5 | 6 | 5 | 6 | 4 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | 6 | 6 | 6 | 2 | 1 | 4 | EEE | 1
+9a8a58e0-15f4-4ad6-9890-8084780b90fc | N | Y | 317 | 3 | 6 | 6 | 7 | 5 | 6 | 5 | 6 | 7 | 6 | 6 | 6 | 6 | 6 | 7 | 6 | 6 | 6 | 7 | 5 | 6 | 7 | 7 | 6 | 6 | 7 | 7 | 6 | 2 | 1 | 4 | Investigador | 1
+2c5c8720-d0a1-48ea-8b35-adf91fb3b8b4 | N | Y | 204 | 3 | 4 | 5 | 5 | 5 | 6 | 4 | 5 | 6 | 4 | 3 | 6 | 6 | 4 | 4 | 6 | 5 | 7 | 6 | 4 | 7 | 5 | 5 | 6 | 5 | 2 | 6 | 5 | 1 | 2 | 4 | EEE | 1
+fbf8fbaa-aa46-49f2-9717-44db0d5dcf6f | N | Y | 158 | 6 | 6 | 6 | 7 | 5 | 7 | 6 | 6 | 7 | 6 | 7 | 7 | 6 | 6 | 7 | 6 | 6 | 7 | 7 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 2 | 2 | 4 | Mestro | 1
+5e13f6f3-bd2d-45cb-9d47-717f518a213f | N | Y | 226 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 5 | 5 | 5 | 3 | 5 | 5 | 5 | 3 | 2 | 4 | Investigador | 1
+00c9e43e-7c3d-42ec-b283-488388728c6e | N | Y | 185 | 3 | 6 | 7 | 7 | 3 | 7 | 6 | 6 | 7 | 5 | 6 | 5 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 3 | 7 | 7 | 7 | 2 | 2 | 4 | Maestro | 1
+f7da8ad8-e150-4d47-8abf-33ce1a9f4b9d | N | Y | 71 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 2 | 1 | 4 | Psicóloga | 1
+5627f8f5-9e45-4b1b-99e4-82454f0b9ad1 | N | Y | 267 | 4 | 5 | 2 | 5 | 4 | 6 | 5 | 3 | 4 | 3 | 4 | 2 | 7 | 6 | 3 | 6 | 7 | 7 | 6 | 3 | 6 | 5 | 7 | 4 | 5 | 5 | 5 | 2 | 2 | 1 | 4 | EEE | 1
+6d4f4450-73a7-449e-b54d-fa6b694e3535 | N | Y | 145 | 4 | 6 | 6 | 6 | 4 | 6 | 5 | 5 | 7 | 5 | 6 | 4 | 6 | 5 | 7 | 5 | 6 | 6 | 6 | 7 | 7 | 6 | 6 | 6 | 6 | 7 | 7 | 6 | 2 | 1 | 4 | Trabajadora social | 1
+7a2b18bc-2b69-4b44-bf0c-707a3a2515d1 | N | Y | 681 | 4 | 7 | 7 | 4 | 3 | 7 | 4 | 5 | 7 | 5 | 2 | 5 | 4 | 7 | 7 | 7 | 7 | 6 | 7 | 4 | 6 | 4 | 7 | 7 | 7 | 6 | 2 | 6 | 2 | 1 | 4 | English teacher | 1
+3dad9788-9786-4805-8c66-95fbe45f2f8e | N | Y | 221 | 6 | 6 | 7 | 7 | 4 | 7 | 5 | 7 | 7 | 6 | 7 | 6 | 6 | 6 | 7 | 6 | 6 | 6 | 7 | 6 | 6 | 7 | 7 | 6 | 5 | 7 | 7 | 6 | 2 | 2 | 4 | Psicólogo | 1
+e1efa64d-ae8a-4ede-8481-d60aea819dea | N | Y | 430 | 6 | 5 | 6 | 5 | 4 | 6 | 7 | 6 | 7 | 5 | 5 | 4 | 4 | 5 | 5 | 6 | 7 | 7 | 6 | 5 | 5 | 4 | 7 | 4 | 4 | 7 | 7 | 5 | 2 | 1 | 4 | Researcher | 1
+7127c602-84d4-4b59-b8ce-0dcf9b27a9e4 | N | Y | 120 | 3 | 4 | 5 | 7 | 3 | 5 | 7 | 7 | 7 | 6 | 7 | 4 | 7 | 7 | 4 | 7 | 7 | 7 | 7 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 6 | 2 | 2 | 4 | EEE | 1
+39ab97b0-a0f5-4b74-9adb-78f6c63c3c06 | N | Y | 197 | 3 | 6 | 6 | 7 | 4 | 6 | 5 | 6 | 7 | 5 | 6 | 4 | 5 | 5 | 5 | 6 | 6 | 6 | 5 | 5 | 6 | 6 | 6 | 6 | 3 | 5 | 5 | 5 | 2 | 2 | 4 | Investigador | 1
+bf4930f2-5f00-4ce3-8200-204ae65b02f4 | N | Y | 114 | 4 | 7 | 4 | 3 | 4 | 6 | 6 | 6 | 4 | 3 | 6 | 5 | 5 | 1 | 2 | 4 | 6 | 4 | 4 | 4 | 5 | 3 | 6 | 5 | 7 | 5 | 5 | 6 | 2 | 1 | 4 | EEE | 1
+9308d939-0eea-43e2-b2dd-44756a3a4860 | N | Y | 201 | 2 | 7 | 7 | 7 | 5 | 6 | 6 | 6 | 7 | 4 | 6 | 4 | 5 | 6 | 7 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 7 | 7 | 6 | 7 | 7 | 6 | 2 | 2 | 4 | EEE | 1
+b61a9f2d-b066-45fc-89ad-150fa126c797 | N | Y | 172 | 4 | 7 | 6 | 6 | 6 | 6 | 6 | 7 | 7 | 6 | 5 | 4 | 5 | 6 | 4 | 7 | 6 | 7 | 7 | 5 | 7 | 4 | 5 | 5 | 3 | 6 | 5 | 7 | 1 | 2 | 4 | EEE | 1
+028cdf40-1af7-4acf-b333-0a7316e7a4d4 | N | Y | 140 | 3 | 7 | 7 | 7 | 5 | 7 | 6 | 7 | 7 | 6 | 7 | 4 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 3 | 1 | 4 | Trabajadora social | 1
+26528065-f738-4f49-ba7c-0bfe673e9528 | N | Y | 495 | 7 | 3 | 7 | 7 | 5 | 6 | 5 | 7 | 7 | 2 | 6 | 4 | 4 | 5 | 2 | 6 | 6 | 6 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 2 | 1 | 1 | Licenciatura en Ingeniería en sistema y computación | 3
+01892117-d1bd-4c42-ba1c-6485f2d47f5f | N | Y | 200 | 2 | 7 | 5 | 5 | 5 | 6 | 6 | 7 | 7 | 7 | 6 | 5 | 7 | 7 | 6 | 7 | 7 | 7 | 7 | 7 | 6 | 4 | 7 | 7 | 7 | 7 | 7 | 7 | 2 | 2 | 4 | EEE | 1
+a942f92e-584f-44a5-9e82-ec0c9416a721 | N | Y | 150 | 4 | 7 | 5 | 6 | 4 | 6 | 7 | 6 | 6 | 6 | 6 | 4 | 6 | 7 | 7 | 6 | 6 | 6 | 6 | 4 | 6 | 4 | 6 | 6 | 4 | 4 | 6 | 6 | 2 | 1 | 4 | EEE | 1
+5a78ade3-1b90-4739-8c7d-74e11178f9c3 | N | Y | 339 | 2 | 7 | 2 | 3 | 4 | 5 | 7 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 4 | 6 | 7 | 7 | 7 | 6 | 7 | 4 | 7 | 6 | 4 | 5 | 7 | 1 | 2 | 1 | 4 | EEE | 1
+9450d004-c26d-40d4-a687-93f10064625e | N | Y | 1681 | 7 | 7 | 6 | 7 | 6 | 6 | 7 | 6 | 6 | 6 | 6 | 5 | 6 | 7 | 7 | 7 | 6 | 7 | 7 | 6 | 4 | 6 | 3 | 4 | 5 | 6 | 6 | 6 | 2 | 1 | 4 | EEE | 1
+40151680-c0f0-4eb0-a043-fa68bba3749f | N | Y | 255 | 6 | 4 | 7 | 7 | 5 | 7 | 5 | 5 | 7 | 7 | 7 | 4 | 7 | 6 | 4 | 7 | 7 | 7 | 6 | 4 | 7 | 6 | 7 | 6 | 4 | 5 | 7 | 7 | 1 | 1 | 4 | EEE | 1
+4f22dd13-dbab-4443-abba-6790b7fa33f3 | N | Y | 113 | 4 | 6 | 4 | 5 | 6 | 5 | 4 | 6 | 6 | 6 | 5 | 5 | 5 | 7 | 6 | 6 | 6 | 7 | 6 | 5 | 6 | 5 | 6 | 7 | 5 | 6 | 6 | 6 | 2 | 2 | 4 | EEE | 1
+c6f4624c-ccfe-43ad-9c03-9f0c1359a5ba | N | Y | 128 | 6 | 6 | 6 | 7 | 5 | 7 | 5 | 7 | 7 | 5 | 7 | 3 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 6 | 7 | 7 | 6 | 2 | 2 | 4 | Psicólogo | 1
+
+
+Imagen del portafolio de resultados 
+![Portfolio of results-2](https://github.com/dimas507/Data_Availability/assets/99894182/117fa7b4-1bcc-43eb-808f-5b48ed4ff32e)
+
+
+Imagen del diagrama de valores medios
+![Diagram of average values-2](https://github.com/dimas507/Data_Availability/assets/99894182/20ab0fb0-02ed-45d8-82f4-634393ca328e)
+
+
+Imagen de la descripción de pares de palabras 
+![Description of word-pairs-2](https://github.com/dimas507/Data_Availability/assets/99894182/51d1c180-9cea-414e-a1d2-4fba9e8cd833)
+
 
 
 
