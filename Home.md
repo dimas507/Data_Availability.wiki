@@ -1288,6 +1288,7 @@ plt.savefig("likert_scale_ratings.png", dpi=300)
 
 plt.show()
 
+```
 ![Fig6 Forms](https://github.com/dimas507/Data_Availability/assets/99894182/34f0faf6-b33f-4f51-80db-0207f7be561a)
 
 
